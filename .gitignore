@@ -17,3 +17,5 @@ reports/preview-mobile.html
 drop/processed-*/
 drop/Screenshot*
 .staticrypt.json
+privacy-evidence/src/
+privacy-evidence/.staticrypt.json

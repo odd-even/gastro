@@ -12,8 +12,9 @@ Working files for Gastroenterology Associates of Central Virginia (Lynchburg, VA
 |------|---------|
 | `drop/` | Inbox for full-size screenshots. Say **process drop** |
 | `_assets/` | Filed screenshots |
-| `reports/` | HTML client reports (encrypted copies published) |
-| `reports/src/` | Editable plaintext (private workspace only) |
+| `reports/` | Monthly Digital Presence HTML (encrypted copies published) |
+| `reports/src/` | Editable plaintext for monthly reports (private workspace only) |
+| `privacy-evidence/` | Standalone privacy evidence share (separate from monthly hub) |
 | `monthly-reports/` | Markdown drafts |
 | `tracker.md` | What’s active, blocked, done |
 | `activity-log.md` | Dated log that feeds the monthly report |
@@ -26,3 +27,8 @@ STATICRYPT_PASSWORD='Gastro2026' ./scripts/encrypt-reports.sh
 ```
 
 Then push the encrypted hub to the public Pages repo (`odd-even/gastro`).
+
+Privacy evidence is separate:
+
+**URL:** https://odd-even.github.io/gastro/privacy-evidence/  
+Encrypt from `privacy-evidence/` (see that folder’s README), then publish the encrypted `privacy-evidence/` folder — not the monthly hub.

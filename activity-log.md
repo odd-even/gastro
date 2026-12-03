@@ -47,3 +47,4 @@ Append-only. Each entry feeds the monthly report.
 
 - Added privacy evidence report: `reports/src/2026-12-privacy-evidence.html` with Dec 3 GA4/Squarespace admin screenshots (A-01–A-23) and live Playwright network / authorized submit panels under `_assets/2026-12/privacy-evidence/`.
 - Hub index lists December privacy evidence as latest. Encrypted with existing hub password and published to https://odd-even.github.io/gastro/
+- Moved privacy evidence to a standalone share at `privacy-evidence/` (not listed on the monthly Digital Presence hub). Live URL: https://odd-even.github.io/gastro/privacy-evidence/
