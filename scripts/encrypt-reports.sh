@@ -26,7 +26,7 @@ npx --yes staticrypt \
   --remember 30 \
   --short \
   --template reports/gate-template.html \
-  --template-title "Digital Presence" \
+  --template-title "Gastro" \
   --template-instructions "Password-protected client report. Enter the password from ODD + EVEN to continue." \
   --template-button "Open report" \
   --template-placeholder "Password" \
