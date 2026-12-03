@@ -16,7 +16,4 @@ reports/preview-mobile.html
 
 drop/processed-*/
 drop/Screenshot*
-
-# Never publish editable plaintext
-reports/src/
-reports/encrypted/
+.staticrypt.json
